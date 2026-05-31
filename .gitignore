@@ -1,0 +1,14 @@
+.env
+.env.local
+sulabh_resume_updated.pdf
+.venv*
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.pyo
+staging_*/
+tmp_*/
+*.wav
+.claude/.statusline_session_*
+.hf_cache/
+.claude/scheduled_tasks.lock
