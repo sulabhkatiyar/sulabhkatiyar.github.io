@@ -92,6 +92,19 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
     updateParentMaxHeights(card);
+
+    // Re-measure parent heights after CSS transition completes
+    if (content._transitionHandler) {
+      content.removeEventListener('transitionend', content._transitionHandler);
+    }
+    content._transitionHandler = function (e) {
+      if (e.target !== content) return;
+      if (e.propertyName !== 'max-height') return;
+      content.removeEventListener('transitionend', content._transitionHandler);
+      content._transitionHandler = null;
+      updateParentMaxHeights(card);
+    };
+    content.addEventListener('transitionend', content._transitionHandler);
   }
 
   document.querySelectorAll('.expandable-header').forEach(function (header) {
