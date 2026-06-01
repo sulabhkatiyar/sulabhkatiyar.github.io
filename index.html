@@ -82,7 +82,11 @@
             <span class="expand-icon">+</span>
           </div>
           <div class="expandable-content">
-            <p>Built an embedding model for medical entity linking. Improved accuracy from 65% to 84%.</p>
+            <ul role="list">
+              <li>Trained a discriminative embedding model for medical entity linking</li>
+              <li>Supports both English and multi-lingual entity linking tasks</li>
+              <li>Improved entity linking accuracy from <strong>65% to 84%</strong></li>
+            </ul>
           </div>
         </div>
 
@@ -92,7 +96,11 @@
             <span class="expand-icon">+</span>
           </div>
           <div class="expandable-content">
-            <p>Continued pre-training on medical domain data. Achieved +10 points improvement on medical benchmarks.</p>
+            <ul role="list">
+              <li>Continually pre-trained (CPT) MedGemma on medical domain data</li>
+              <li>Used as the foundational base model for all downstream tasks (Parrotlet-A, etc.)</li>
+              <li>Improved zero-shot accuracy on medical evaluation benchmarks by <strong>10 points</strong></li>
+            </ul>
           </div>
         </div>
 
@@ -102,7 +110,11 @@
             <span class="expand-icon">+</span>
           </div>
           <div class="expandable-content">
-            <p>Built a multimodal LLM for medical speech-to-text. Beats Gemini 2.5 Pro on medical ASR by 1 WER point.</p>
+            <ul role="list">
+              <li>Architecture: Whisper Encoder → MLP Projector → MedGemma Decoder</li>
+              <li>Built on the CPT MedGemma base model (connects to project above)</li>
+              <li>Beats Gemini 2.5 Pro on medical speech recognition (ASR) by <strong>1 WER point</strong></li>
+            </ul>
           </div>
         </div>
 
@@ -112,7 +124,12 @@
             <span class="expand-icon">+</span>
           </div>
           <div class="expandable-content">
-            <p>Applied GRPO and DPO alignment to Parrotlet-A. Beats Gemini 2.5 Pro by 2 and 2.5 WER points using less than 2% training samples.</p>
+            <ul role="list">
+              <li>Applied GRPO and Online DPO alignment to Parrotlet-A for ASR</li>
+              <li>Both models trained with less than <strong>2%</strong> of training samples</li>
+              <li>GRPO model beats Gemini 2.5 Pro by <strong>2 WER points</strong></li>
+              <li>DPO model beats Gemini 2.5 Pro by <strong>2.5 WER points</strong></li>
+            </ul>
           </div>
         </div>
 
@@ -122,7 +139,11 @@
             <span class="expand-icon">+</span>
           </div>
           <div class="expandable-content">
-            <p>Developed confidence calibration for medical transcription. Achieved 93% sentence-level and 76% token-level confidence accuracy.</p>
+            <ul role="list">
+              <li>Word and sentence level confidence scoring for model predictions</li>
+              <li>Built predictive models (Logistic Regression, XGBoost) using token and sequence level metrics</li>
+              <li>Predictive accuracy: <strong>93%</strong> for sentence level, <strong>76%</strong> for token level confidence</li>
+            </ul>
           </div>
         </div>
 
@@ -132,7 +153,12 @@
             <span class="expand-icon">+</span>
           </div>
           <div class="expandable-content">
-            <p>Quantized models to INT4/INT8/FP8 formats. Achieved 2x throughput improvement with no quality loss.</p>
+            <ul role="list">
+              <li>Quantization methods: INT4 (AWQ, GPTQ), INT8 (SmoothQuant), FP8</li>
+              <li>INT4: average <strong>2x</strong> gain on throughput and latency</li>
+              <li>FP8: <strong>1.4x</strong> throughput/latency gain, <strong>1.2x</strong> TTFT (Time to First Token) improvement</li>
+              <li>No degradation on model WER metrics across all quantization formats</li>
+            </ul>
           </div>
         </div>
 
@@ -142,7 +168,10 @@
             <span class="expand-icon">+</span>
           </div>
           <div class="expandable-content">
-            <p>Optimized inference using vLLM and TensorRT for hybrid multimodal architecture.</p>
+            <ul role="list">
+              <li>Implemented vLLM and TensorRT conversion for production deployment</li>
+              <li>Optimized for the hybrid Encoder-Projector-Decoder architecture (Parrotlet-A)</li>
+            </ul>
           </div>
         </div>
 
@@ -167,7 +196,13 @@
             <span class="expand-icon">+</span>
           </div>
           <div class="expandable-content">
-            <p>Led development of planning, intent discovery, and RAG modules for a multi-agent chatbot platform.</p>
+            <ul role="list">
+              <li>Led development of three core modules:</li>
+              <li>Planning Module: goal discovery, tools abstraction, agent action/environment, plan generation</li>
+              <li>Intent Discovery Module: intent disambiguation, query domain routing, response generation</li>
+              <li>RAG Module: retrieval, re-ranking, facts indexing, query execution planning</li>
+              <li>Instruction fine-tuned open source LLMs: LLAMA 3.1 (70B, 8B), LLAMA 3.2 (3B, 1B), Phi-3 Mini</li>
+            </ul>
           </div>
         </div>
 
@@ -177,7 +212,10 @@
             <span class="expand-icon">+</span>
           </div>
           <div class="expandable-content">
-            <p>Continued pre-training for Indic language capabilities. Achieved +12% improvement in Indic benchmarks.</p>
+            <ul role="list">
+              <li>Continued pre-training using High Rank LoRA, dataset sampling, and model merging</li>
+              <li>Improved Indic language capabilities by <strong>+12%</strong> on in-house test dataset</li>
+            </ul>
           </div>
         </div>
 
@@ -187,7 +225,10 @@
             <span class="expand-icon">+</span>
           </div>
           <div class="expandable-content">
-            <p>Fine-tuned chat model with +14% improvement on general queries.</p>
+            <ul role="list">
+              <li>Instruction fine-tuned using Chain-of-Thought (CoT) augmented reasoning and adversarial query augmentation</li>
+              <li>Improved accuracy on general non-factual queries by <strong>14 points</strong> (in-house evaluation set)</li>
+            </ul>
           </div>
         </div>
 
@@ -197,7 +238,11 @@
             <span class="expand-icon">+</span>
           </div>
           <div class="expandable-content">
-            <p>Built web-augmented retrieval generation. Achieved +15% improvement above base chat model.</p>
+            <ul role="list">
+              <li>Krutrim LLM tuned for handling factual queries using web-search information</li>
+              <li>Complements the Chat Model (which handles non-factual queries)</li>
+              <li>Improvement of <strong>15%</strong> above base chat model</li>
+            </ul>
           </div>
         </div>
 
@@ -207,7 +252,10 @@
             <span class="expand-icon">+</span>
           </div>
           <div class="expandable-content">
-            <p>Built the first Indic LLM with function calling and structured output capabilities.</p>
+            <ul role="list">
+              <li>First Indic LLM with function calling support</li>
+              <li>Live in production for: chat analysis, query classification, prompt suggestion, tool calling</li>
+            </ul>
           </div>
         </div>
 
@@ -217,7 +265,11 @@
             <span class="expand-icon">+</span>
           </div>
           <div class="expandable-content">
-            <p>Applied DPO for alignment. Achieved +25 points on helpfulness, harmlessness, honesty, neutrality, and cultural sensitivity.</p>
+            <ul role="list">
+              <li>Alignment dimensions: HHH (Helpful, Honest, Harmless), political/religious neutrality, Indian cultural sensitivity, conformity bias, identity bias</li>
+              <li>Generated <strong>10k</strong> data points for multi-stage DPO using prompt engineering on Mistral and GPT-4</li>
+              <li>Improvement: <strong>+25 percentage points</strong> across alignment benchmarks</li>
+            </ul>
           </div>
         </div>
 
@@ -227,7 +279,13 @@
             <span class="expand-icon">+</span>
           </div>
           <div class="expandable-content">
-            <p>Built SOTA Indic embedding model. Achieved +7% improvement over XLMR and IndicBERT.</p>
+            <ul role="list">
+              <li>Pre-trained and fine-tuned embedding model for Indic language retrieval/ranking tasks</li>
+              <li>Trained a custom Indic tokenizer: <strong>130k</strong> token vocabulary using Byte-Pair Encoding</li>
+              <li>Supports English and 11 major Indian languages</li>
+              <li>SOTA on Indic languages: <strong>+7%</strong> ahead of XLMR and IndicBERT</li>
+              <li>Comparable with SOTA on MTEB (English): within <strong>1-3 percentage points</strong></li>
+            </ul>
           </div>
         </div>
 
@@ -237,7 +295,11 @@
             <span class="expand-icon">+</span>
           </div>
           <div class="expandable-content">
-            <p>Built automated evaluation pipeline using LLM as judge. Achieved 90% reduction in evaluation time.</p>
+            <ul role="list">
+              <li>Built alignment evaluation pipeline using LLM-as-a-Judge</li>
+              <li>Reduced model evaluation time by <strong>90+%</strong></li>
+              <li>Used to evaluate DPO alignment improvements</li>
+            </ul>
           </div>
         </div>
 
@@ -262,7 +324,12 @@
             <span class="expand-icon">+</span>
           </div>
           <div class="expandable-content">
-            <p>Distilled large models to smaller ones. Achieved 100x compute savings and 2x deployment cost reduction.</p>
+            <ul role="list">
+              <li>Distilled encoder-based language models (BERT family) using <strong>100x</strong> less data and compute compared to DistillBERT, TinyBERT</li>
+              <li>Developed a reusable pipeline for distillation of all language models deployed in production</li>
+              <li>Compression ratio: <strong>0.5</strong> (2x deployment cost reduction)</li>
+              <li><strong>100x</strong> GPU compute savings during the distillation process itself</li>
+            </ul>
           </div>
         </div>
 
@@ -272,7 +339,14 @@
             <span class="expand-icon">+</span>
           </div>
           <div class="expandable-content">
-            <p>Compressed translation model from 600M to 32M parameters. Achieved 50x cost reduction.</p>
+            <ul role="list">
+              <li>Built a mini translation model for code-mixed translation from Indian languages to English</li>
+              <li>Created training dataset using Google Translate and AI4Bharat</li>
+              <li>Trained from scratch: <strong>600M</strong> parameter Indic-to-English translation model</li>
+              <li>Distilled to <strong>32M</strong> parameters and deployed to production</li>
+              <li>Replaced existing 1.2B parameter model — <strong>50x</strong> deployment cost reduction</li>
+              <li>Received Performance Recognition award at Salesken</li>
+            </ul>
           </div>
         </div>
 
@@ -282,7 +356,10 @@
             <span class="expand-icon">+</span>
           </div>
           <div class="expandable-content">
-            <p>Built real-time conversation event detection for sales calls.</p>
+            <ul role="list">
+              <li>Real-time detection of events during sales conversations</li>
+              <li>Event types: need discovery, customer objection, agent clarification, consultative selling, question detection</li>
+            </ul>
           </div>
         </div>
 
@@ -292,7 +369,11 @@
             <span class="expand-icon">+</span>
           </div>
           <div class="expandable-content">
-            <p>Built call summarization using BART/T5 encoder with RoBERTa.</p>
+            <ul role="list">
+              <li>Post-call insights for sales agents/managers for follow-up calls</li>
+              <li>BART/T5 for call summarization</li>
+              <li>RoBERTa for sentiment classification and entity detection</li>
+            </ul>
           </div>
         </div>
 
@@ -302,7 +383,11 @@
             <span class="expand-icon">+</span>
           </div>
           <div class="expandable-content">
-            <p>Fine-tuned LLAMA 2 7B for real-time sales cue generation.</p>
+            <ul role="list">
+              <li>Two-component real-time cuing system for sales agents:</li>
+              <li>Cue Generation: LLAMA 2 7B fine-tuned on product information, web-scraped data, company policies</li>
+              <li>Cue Classification: BERT for categorization and real-time semantic search retrieval of cues</li>
+            </ul>
           </div>
         </div>
 
@@ -324,8 +409,103 @@
         <span class="expand-icon">+</span>
       </div>
       <div class="expandable-content">
-        <p>Building ASR models for underserved Northeast Indian languages. Released 13+ CTC adapter models on MMS-1B (~2.19M params each) for languages including Garo (22.4% WER), Mizo, Nagamese, Chakma, and more. Trained on 26+ datasets from ARTPARK-IISc Vaani initiative. This work addresses a critical gap &mdash; very few developers globally are building speech technology for these languages.</p>
-        <p><a href="https://huggingface.co/sulabhkatiyar" target="_blank" rel="noopener noreferrer">View models on Hugging Face &rarr;</a></p>
+        <p>Building the first publicly available ASR and TTS models for 15 Northeast Indian languages across 7 states. CTC adapters on MMS-1B (Meta's Massively Multilingual Speech model) with ~2.19M trainable parameters per language. Data sourced from ARTPARK-IISc Vaani initiative.</p>
+        <p><a href="https://huggingface.co/sulabhkatiyar" target="_blank" rel="noopener noreferrer">View all models on Hugging Face &rarr;</a></p>
+
+        <div class="project-card">
+          <div class="expandable-header" role="button" tabindex="0" aria-expanded="false">
+            <h3>Motivation</h3>
+            <span class="expand-icon">+</span>
+          </div>
+          <div class="expandable-content">
+            <ul role="list">
+              <li>Very few developers globally are building speech technology for NE Indian languages</li>
+              <li>These are among the first publicly available ASR models for most of these 15 languages</li>
+              <li>Languages span 7 NE states: Meghalaya, Mizoram, Nagaland, Assam, Arunachal Pradesh, Tripura, Manipur</li>
+              <li>Training ranges from <strong>82 samples</strong> (Nyishi) to <strong>41,834 samples</strong> (Garo) &mdash; commitment to even the most extreme low-resource cases</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="expandable-header" role="button" tabindex="0" aria-expanded="false">
+            <h3>Data Processing Pipeline</h3>
+            <span class="expand-icon">+</span>
+          </div>
+          <div class="expandable-content">
+            <ul role="list">
+              <li>Source: <a href="https://vaani.iisc.ac.in/" target="_blank" rel="noopener noreferrer">ARTPARK-IISc Vaani</a> crowd-sourced speech data</li>
+              <li>Audio: resample to 16 kHz mono WAV, clip to max 30 seconds</li>
+              <li>Text: NFC Unicode normalization, lowercase, Latin/Roman script transcription</li>
+              <li>Non-tonal languages (e.g. Garo): <strong>7x augmentation</strong> &mdash; speed (0.9x, 1.1x) + pitch (-2, -1, +1, +2 semitones) + SpecAugment</li>
+              <li>Tonal languages (most NE languages): <strong>3x augmentation</strong> &mdash; speed only. Pitch shift disabled to preserve tonal characteristics</li>
+              <li>TTS data: SNR-based quality filtering (high &ge;20 dB), LUFS normalization</li>
+              <li>Total: <strong>71 datasets</strong> published (15 ASR base + 15 ASR augmented + 15 TTS base + 8 TTS specialized + others)</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="expandable-header" role="button" tabindex="0" aria-expanded="false">
+            <h3>ASR Models (15 Languages)</h3>
+            <span class="expand-icon">+</span>
+          </div>
+          <div class="expandable-content">
+            <ul role="list">
+              <li>Architecture: per-language CTC adapter on frozen facebook/mms-1b-all (~2.19M adapter params, ~8.8 MB each)</li>
+              <li>Higher-resource: 4 epochs, LR 1e-3, batch 32 (Garo, Mizo, Nagamese, Chakma, Wancho, Kokborok, Idu Mishmi)</li>
+              <li>Extreme low-resource: 12&ndash;60 epochs, LR 3e-4, batch 16 (Karbi, Ao, Angami, Rengma, Chakhesang, Rongmei, Tagin, Nyishi)</li>
+              <li>Hardware: AMD MI300X (ROCm), bf16 precision</li>
+            </ul>
+            <ul role="list">
+              <li><a href="https://huggingface.co/sulabhkatiyar/ne-asr-grt" target="_blank" rel="noopener noreferrer">Garo (grt)</a> &mdash; Meghalaya &mdash; WER: <strong>22.42%</strong></li>
+              <li><a href="https://huggingface.co/sulabhkatiyar/ne-asr-lus" target="_blank" rel="noopener noreferrer">Mizo (lus)</a> &mdash; Mizoram &mdash; WER: <strong>33.43%</strong></li>
+              <li><a href="https://huggingface.co/sulabhkatiyar/ne-asr-nag" target="_blank" rel="noopener noreferrer">Nagamese (nag)</a> &mdash; Nagaland &mdash; WER: <strong>55.06%</strong></li>
+              <li><a href="https://huggingface.co/sulabhkatiyar/ne-asr-tgj" target="_blank" rel="noopener noreferrer">Tagin (tgj)</a> &mdash; Arunachal Pradesh &mdash; WER: <strong>55.56%</strong></li>
+              <li><a href="https://huggingface.co/sulabhkatiyar/ne-asr-mjw" target="_blank" rel="noopener noreferrer">Karbi (mjw)</a> &mdash; Assam &mdash; WER: <strong>61.30%</strong></li>
+              <li><a href="https://huggingface.co/sulabhkatiyar/ne-asr-ccp" target="_blank" rel="noopener noreferrer">Chakma (ccp)</a> &mdash; Tripura &mdash; WER: <strong>62.33%</strong></li>
+              <li><a href="https://huggingface.co/sulabhkatiyar/ne-asr-njm" target="_blank" rel="noopener noreferrer">Angami (njm)</a> &mdash; Nagaland &mdash; WER: <strong>66.27%</strong></li>
+              <li><a href="https://huggingface.co/sulabhkatiyar/ne-asr-clk" target="_blank" rel="noopener noreferrer">Idu Mishmi (clk)</a> &mdash; Arunachal Pradesh &mdash; WER: <strong>67.59%</strong></li>
+              <li><a href="https://huggingface.co/sulabhkatiyar/ne-asr-njo" target="_blank" rel="noopener noreferrer">Ao Naga (njo)</a> &mdash; Nagaland &mdash; WER: <strong>71.95%</strong></li>
+              <li><a href="https://huggingface.co/sulabhkatiyar/ne-asr-nri" target="_blank" rel="noopener noreferrer">Chakhesang (nri)</a> &mdash; Nagaland &mdash; WER: <strong>72.60%</strong></li>
+              <li><a href="https://huggingface.co/sulabhkatiyar/ne-asr-nnp" target="_blank" rel="noopener noreferrer">Wancho (nnp)</a> &mdash; Arunachal Pradesh &mdash; WER: <strong>73.77%</strong></li>
+              <li><a href="https://huggingface.co/sulabhkatiyar/ne-asr-trp" target="_blank" rel="noopener noreferrer">Kokborok (trp)</a> &mdash; Tripura &mdash; WER: <strong>74.26%</strong></li>
+              <li><a href="https://huggingface.co/sulabhkatiyar/ne-asr-nre" target="_blank" rel="noopener noreferrer">Rengma (nre)</a> &mdash; Nagaland &mdash; WER: <strong>75.71%</strong></li>
+              <li><a href="https://huggingface.co/sulabhkatiyar/ne-asr-njz" target="_blank" rel="noopener noreferrer">Nyishi (njz)</a> &mdash; Arunachal Pradesh &mdash; WER: <strong>93.68%</strong></li>
+              <li><a href="https://huggingface.co/sulabhkatiyar/ne-asr-nbu" target="_blank" rel="noopener noreferrer">Rongmei Naga (nbu)</a> &mdash; Manipur &mdash; WER: <strong>99.46%</strong></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="expandable-header" role="button" tabindex="0" aria-expanded="false">
+            <h3>TTS Datasets <span class="badge badge-wip">WIP</span></h3>
+            <span class="expand-icon">+</span>
+          </div>
+          <div class="expandable-content">
+            <ul role="list">
+              <li><strong>15 base TTS datasets + 8 specialized datasets</strong> prepared for 3 TTS frameworks</li>
+              <li>MMS-VITS fine-tuning datasets (3 languages)</li>
+              <li>F5-TTS training datasets at 24 kHz (4 languages: Garo, Nagamese, Chakma, Mizo)</li>
+              <li>Coqui multilingual TTS dataset: 15 languages, <strong>61,943 clips</strong>, <strong>83.5 hours</strong></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="expandable-header" role="button" tabindex="0" aria-expanded="false">
+            <h3>Ongoing &amp; Future Work</h3>
+            <span class="expand-icon">+</span>
+          </div>
+          <div class="expandable-content">
+            <ul role="list">
+              <li>TTS model training across 3 frameworks (MMS-VITS, F5-TTS, Coqui VITS)</li>
+              <li>Whisper model fine-tuning for NE languages (silver-label dataset prepared, 23 GB)</li>
+              <li>Publication in preparation: &ldquo;NE-ASR: MMS-1B Adapters for Northeast Indian Languages&rdquo;</li>
+            </ul>
+          </div>
+        </div>
+
       </div>
     </div>
 
@@ -339,8 +519,21 @@
         <span class="expand-icon">+</span>
       </div>
       <div class="expandable-content">
-        <p>Built an Eagle3 speculative decoding head for Sarvam-30B. Achieves 2.53x mean speedup with mathematically lossless output. Average 3.31 tokens accepted per draft step.</p>
-        <p><a href="https://huggingface.co/sulabhkatiyar/eagle3-sarvam-30b" target="_blank" rel="noopener noreferrer">View on Hugging Face &rarr;</a></p>
+        <ul role="list">
+          <li>Architecture: 1-layer Llama-style transformer draft head (~<strong>2B params</strong>) for Sarvam-30B (MoE). Based on <a href="https://arxiv.org/abs/2503.01840" target="_blank" rel="noopener noreferrer">Eagle3 architecture</a></li>
+          <li>Ingests auxiliary hidden states from 3 mid-target layers [0, 9, 18]</li>
+          <li>Trained for 1 epoch on <strong>248k</strong> multilingual records (English + 11 Indian languages + code/reasoning)</li>
+          <li>Training: single AMD MI300X, ~18 hours, AdamW, cosine LR decay</li>
+          <li>Results: <strong>2.53x</strong> mean speedup, <strong>3.31</strong> tokens/step, <strong>67.8%</strong> position-0 acceptance</li>
+          <li>Per-benchmark: GSM8K <strong>3.19x</strong> (peak), MT-Bench <strong>2.34x</strong>, HumanEval <strong>2.23x</strong></li>
+          <li>Per-language: English <strong>2.81x</strong>, Hindi <strong>2.47x</strong>, Tamil <strong>2.14x</strong>, Bengali <strong>2.20x</strong></li>
+          <li>Mathematically lossless &mdash; identical output to standard decoding</li>
+          <li>vLLM integration with custom patches</li>
+        </ul>
+        <p class="model-links">
+          <a href="https://huggingface.co/sulabhkatiyar/eagle3-sarvam-30b" target="_blank" rel="noopener noreferrer">Model &rarr;</a>
+          <a href="https://huggingface.co/datasets/sulabhkatiyar/eagle3-sarvam-30b-training-data" target="_blank" rel="noopener noreferrer">Training Dataset &rarr;</a>
+        </p>
       </div>
     </div>
 
@@ -354,8 +547,20 @@
         <span class="expand-icon">+</span>
       </div>
       <div class="expandable-content">
-        <p>Fine-tuned Gemma-3-270m-it for translation from English to 11 Indian languages using the BPCC parallel corpus.</p>
-        <p><a href="https://huggingface.co/sulabhkatiyar/english-to-indic-translate-gemma270m" target="_blank" rel="noopener noreferrer">View on Hugging Face &rarr;</a></p>
+        <ul role="list">
+          <li>Model: Gemma-3-270m-it fine-tuned (<strong>268M params</strong>, only <strong>512 MB</strong>)</li>
+          <li>11 Languages: Hindi, Bengali, Tamil, Telugu, Marathi, Gujarati, Kannada, Malayalam, Punjabi, Odia, Assamese</li>
+          <li>Training: up to <strong>200k</strong> examples per language from AI4Bharat BPCC corpus</li>
+          <li>Sequence packing for efficient training, bfloat16 precision</li>
+          <li>English &rarr; Indic direction only</li>
+          <li>Companion datasets: scientific papers (PubMed), ML arXiv, arXiv markdown</li>
+        </ul>
+        <p class="model-links">
+          <a href="https://huggingface.co/sulabhkatiyar/english-to-indic-translate-gemma270m" target="_blank" rel="noopener noreferrer">Model &rarr;</a>
+          <a href="https://huggingface.co/datasets/sulabhkatiyar/english-indic-scientific_papers_pubmed" target="_blank" rel="noopener noreferrer">PubMed Dataset &rarr;</a>
+          <a href="https://huggingface.co/datasets/sulabhkatiyar/english-indic-ml_arxiv" target="_blank" rel="noopener noreferrer">ML arXiv Dataset &rarr;</a>
+          <a href="https://huggingface.co/datasets/sulabhkatiyar/english-indic-arxiv_markdown" target="_blank" rel="noopener noreferrer">arXiv Markdown Dataset &rarr;</a>
+        </p>
       </div>
     </div>
 
@@ -369,8 +574,17 @@
         <span class="expand-icon">+</span>
       </div>
       <div class="expandable-content">
-        <p>Exported IndicConformer ASR models to ONNX format for 12 Indian languages. Optimized for efficient batch inference.</p>
-        <p><a href="https://huggingface.co/sulabhkatiyar/indicconformer-120m-onnx" target="_blank" rel="noopener noreferrer">View on Hugging Face &rarr;</a></p>
+        <ul role="list">
+          <li>ONNX exports of AI4Bharat (IIT Madras) IndicConformer models (~<strong>120M params</strong> each)</li>
+          <li>CTC-only exports from hybrid CTC/RNN-T models, ~<strong>470 MB</strong> per language</li>
+          <li>12 Languages: Assamese, Bengali, Gujarati, Hindi, Kannada, Malayalam, Marathi, Odia, Punjabi, Tamil, Telugu, Urdu</li>
+          <li>Cross-platform: CUDA, ROCm, and CPU execution providers</li>
+          <li>Complete preprocessing pipeline and batch inference code provided</li>
+          <li>License: CC-BY-4.0</li>
+        </ul>
+        <p class="model-links">
+          <a href="https://huggingface.co/sulabhkatiyar/indicconformer-120m-onnx" target="_blank" rel="noopener noreferrer">Model &rarr;</a>
+        </p>
       </div>
     </div>
 
@@ -384,8 +598,68 @@
         <span class="expand-icon">+</span>
       </div>
       <div class="expandable-content">
-        <p>8 research implementations spanning the evolution of image captioning: Encoder-Decoder baseline, Spatial Attention, Adaptive Attention, Synchronous Cross-Attention, Bi-LSTM (3 variants), and Image Representation analysis. Published in international journals and conferences.</p>
-        <p><a href="https://github.com/sulabhkatiyar" target="_blank" rel="noopener noreferrer">View repositories on GitHub &rarr;</a></p>
+        <p>PhD thesis exploring deep learning techniques for generating semantically correct image descriptions. Evaluated across 4 benchmark datasets (Flickr8k, Flickr30k, MSCOCO, Hindi Visual Genome) using 7 metrics. Best results on MSCOCO: <strong>BLEU-4 0.329</strong>, <strong>CIDEr 1.041</strong>. Published 5 research papers. All 8 implementations open-sourced.</p>
+        <p><a href="https://github.com/sulabhkatiyar" target="_blank" rel="noopener noreferrer">View all repositories on GitHub &rarr;</a></p>
+
+        <div class="project-card">
+          <div class="expandable-header" role="button" tabindex="0" aria-expanded="false">
+            <h3>Attention Mechanisms</h3>
+            <span class="expand-icon">+</span>
+          </div>
+          <div class="expandable-content">
+            <ul role="list">
+              <li>Spatial Attention &mdash; soft visual attention over image regions. <a href="https://github.com/sulabhkatiyar/Spatial_Att" target="_blank" rel="noopener noreferrer">Spatial_Att</a></li>
+              <li>Adaptive Attention &mdash; visual sentinel for deciding when to attend. <a href="https://github.com/sulabhkatiyar/Adaptive_Att" target="_blank" rel="noopener noreferrer">Adaptive_Att</a></li>
+              <li>Synchronous Cross-Attention &mdash; simultaneous cross-modal attention. <a href="https://github.com/sulabhkatiyar/IC_SCA" target="_blank" rel="noopener noreferrer">IC_SCA</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="expandable-header" role="button" tabindex="0" aria-expanded="false">
+            <h3>Deep LSTM Decoders</h3>
+            <span class="expand-icon">+</span>
+          </div>
+          <div class="expandable-content">
+            <ul role="list">
+              <li>Bi-LSTM: Deep Bidirectional LSTMs for captioning. <a href="https://github.com/sulabhkatiyar/Bi-LSTM" target="_blank" rel="noopener noreferrer">Bi-LSTM</a></li>
+              <li>Bi-S-LSTM: Stacked 3-layer variant (2 T-LSTM + 1 M-LSTM). <a href="https://github.com/sulabhkatiyar/Bi_S_LSTM" target="_blank" rel="noopener noreferrer">Bi_S_LSTM</a></li>
+              <li>Bi-F-LSTM: Variant with residual/FC connections. <a href="https://github.com/sulabhkatiyar/Bi_F_LSTM" target="_blank" rel="noopener noreferrer">Bi_F_LSTM</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="expandable-header" role="button" tabindex="0" aria-expanded="false">
+            <h3>Architecture Analysis &amp; Key Findings</h3>
+            <span class="expand-icon">+</span>
+          </div>
+          <div class="expandable-content">
+            <ul role="list">
+              <li>Encoder-Decoder baseline (Show and Tell) with VGG-16. <a href="https://github.com/sulabhkatiyar/show_tell" target="_blank" rel="noopener noreferrer">show_tell</a></li>
+              <li>Image Representation placement analysis (4 model variations). <a href="https://github.com/sulabhkatiyar/image_in_caption" target="_blank" rel="noopener noreferrer">image_in_caption</a></li>
+              <li>Evaluated 17 CNN architectures as encoders &mdash; found CNN complexity does <strong>NOT</strong> correlate with captioning quality</li>
+              <li>Convolutional decoders fail for sentences &gt;15 words &mdash; cannot model long-term dependencies unlike LSTMs</li>
+              <li>PoS-conditioned visual representations outperform direct PoS input by <strong>8+ percentage points</strong></li>
+              <li>Stacked LSTM with perspective transforms outperformed Visual Attention baselines by <strong>4&ndash;5 BLEU points</strong></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="expandable-header" role="button" tabindex="0" aria-expanded="false">
+            <h3>Semantic Fusion &amp; Hindi Captioning</h3>
+            <span class="expand-icon">+</span>
+          </div>
+          <div class="expandable-content">
+            <ul role="list">
+              <li>Semantic Information Fusion: combined word representations from multiple embedding mechanisms (GloVe, Word2Vec, dependency-based) using ensemble, autoencoder, recurrent fusion, and semantic attention approaches</li>
+              <li>Hindi Visual Genome: created first methods for Hindi sub-region image captioning, proposing 10+ visual information fusion methods for region-specific Hindi captions</li>
+              <li>Best Hindi results (Stacked Fusion VA): <strong>BLEU-1 0.2527</strong>, <strong>CIDEr 0.6939</strong></li>
+            </ul>
+          </div>
+        </div>
+
       </div>
     </div>
 
@@ -395,13 +669,42 @@
   <section id="education">
     <h2>Education</h2>
     <div class="education-list">
-      <div class="education-item">
-        <h3>PhD in Image Caption Generation (AI/CV/NLP)</h3>
-        <p class="meta">NIT Silchar &middot; 2015&ndash;2021</p>
+      <div class="education-item education-item--expandable">
+        <div class="expandable-header" role="button" tabindex="0" aria-expanded="false">
+          <div>
+            <h3>PhD in Image Caption Generation (AI/CV/NLP) &mdash; NIT Silchar</h3>
+            <p class="meta">2015&ndash;2021</p>
+          </div>
+          <span class="expand-icon">+</span>
+        </div>
+        <div class="expandable-content">
+          <p><strong>Thesis:</strong> &ldquo;Generation of semantically correct and relevant descriptions of images using Deep Learning techniques&rdquo;</p>
+          <p><strong>Supervisor:</strong> Dr. Samir K. Borgohain</p>
+          <ul role="list">
+            <li>Explored encoder-decoder, attention, bidirectional LSTM, PoS-guided, and semantic fusion approaches for image captioning</li>
+            <li>Best results on MSCOCO: <strong>BLEU-4 0.329</strong>, <strong>CIDEr 1.041</strong></li>
+            <li>Evaluated across <strong>4 benchmark datasets</strong> (Flickr8k, Flickr30k, MSCOCO, Hindi Visual Genome) using <strong>7 metrics</strong></li>
+            <li>Published <strong>5 research papers</strong>. All <strong>8 implementations</strong> open-sourced on <a href="https://github.com/sulabhkatiyar" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          </ul>
+        </div>
       </div>
-      <div class="education-item">
-        <h3>M.Tech in Computer Science</h3>
-        <p class="meta">NIT Silchar &middot; 2013&ndash;2015</p>
+      <div class="education-item education-item--expandable">
+        <div class="expandable-header" role="button" tabindex="0" aria-expanded="false">
+          <div>
+            <h3>M.Tech in Computer Science &mdash; NIT Silchar</h3>
+            <p class="meta">2013&ndash;2015</p>
+          </div>
+          <span class="expand-icon">+</span>
+        </div>
+        <div class="expandable-content">
+          <p><strong>Research:</strong> &ldquo;Lexical Similarity Based Query-Focused Summarization Using Artificial Immune Systems&rdquo;</p>
+          <p>Published at CSOC 2015, Springer (Advances in Intelligent Systems and Computing, vol. 347)</p>
+          <ul role="list">
+            <li>Proposed a novel query-focused text summarization method using Artificial Immune Systems (AIS) for full semantic sentence comparison</li>
+            <li>Addressed computational complexity of lexical similarity by applying bio-inspired AIS algorithms, enabling scalability with large input data</li>
+            <li><a href="https://link.springer.com/chapter/10.1007/978-3-319-18476-0_29" target="_blank" rel="noopener noreferrer">Read Paper &rarr;</a></li>
+          </ul>
+        </div>
       </div>
       <div class="education-item">
         <h3>B.Tech in Computer Science</h3>
